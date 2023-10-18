@@ -1,6 +1,18 @@
 Welcome to the STS-OrbLib wiki!
 
 # Using the new framework
+To first get started with the framework you need to add it to your mods Maven dependencies
+Add this to your pom file
+```xml
+<dependency>
+        <groupId>ItsLuke.OrbLib</groupId>
+        <artifactId>OrbLib</artifactId>
+        <version>1.0.0</version>
+        <scope>system</scope>
+        <systemPath>${Steam.path}/workshop/content/646570/3053128606/OrbLib.jar</systemPath>
+</dependency>
+```
+
 It's very easy to get started using the framework. It consists of essentially a new base class for your orbs.
 This base class contains new helper functions to add more functionality to your orbs.
 
