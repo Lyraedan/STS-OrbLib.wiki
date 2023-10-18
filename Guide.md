@@ -98,7 +98,8 @@ public class StrikeOrb extends ExtendedOrb {
                         System.out.println(evokedOrRemovedOrbName + " was right clicked.");
                 });
         }
-}```
+}
+```
 
 ## Removing an Orb Listener
 ```java
