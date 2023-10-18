@@ -47,7 +47,7 @@ If you already have a character with Orbs changing it to ExtendedOrb will not br
 * onRightClick
 > OrbLib lets you right click your orb slots to trigger effects. This function is what is called.
 * onRemoved
-> OrbLib has functionality to remove orbs without evoking them. This function is what is called.
+> OrbLib lets you remove orbs without evoking them. This function is what is called.
 
 ## Utility
 * Removing Orbs at specific orb indexes
