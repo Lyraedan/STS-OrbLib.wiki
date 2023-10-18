@@ -5,7 +5,7 @@
 * Functionality to evoke all orbs when every orb slot is filled
 * Rightclickable Orbs - Can be used for specific toggle effects
 * Orb Listener
-> The Orb listener lets you make one Orb listen out the the events of another.
+> The Orb listener lets you make one Orb listen out to the events of another.
 > For example you can make OrbA listen out for when OrbB is channelled.
 
 ### Orb Listener event types
