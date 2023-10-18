@@ -252,3 +252,6 @@ Of course, the ExtendedOrbs are a child of CustomOrb and will function just fine
 
 ## I don't want to evoke all my orbs when I reach orb full capacity.
 That's ok ExtendedChannelOrb has an additional constructor that takes in an ExtendedOrb and a boolean. The boolean determines if it should evoke all your orbs or not at full capacity.
+
+## Do you have an Example Character using the framework?
+I do, however he is not ready just yet.
