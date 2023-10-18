@@ -16,5 +16,6 @@ With this library you would define them like this.
 ...
 }`
 
+And that's it really.
 Worry not, ExtendedOrb itself extends CustomOrb so you're functionality will remain the same but now you'll have access to the OrbLib framework.
 If you already have a character with Orbs changing it to ExtendedOrb will not break anything.
