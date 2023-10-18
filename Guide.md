@@ -44,3 +44,13 @@ If you already have a character with Orbs changing it to ExtendedOrb will not br
 * Evoking Orbs at specific orb indexes
 * Calculate Orb damage based on Strength, Weakened, Flight
 * Calculate Orb block based on Dexterity, Frail
+
+# Base Game Patches
+While OrbLib aims to keep base game patches to a minimum The Defect has been patched so that he uses orbs that use the framework rather then his usual orbs.
+Don't worry if your mod uses his base game orbs they still happily exist and functions.
+The new versions his cards, potions and relics channel are:
+* DefectLightningOrb
+* DefectFrostOrb
+* DefectDarkOrb
+* DefectPlasmaOrb
+Having it patched like this allows Defects orbs to be compatible with other characters also using OrbLib
