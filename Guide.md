@@ -156,7 +156,8 @@ public class StrikeOrb extends ExtendedOrb {
                 effectAmount = 1; // After 1 turn remove the orb
         }
         ... Other code
-}```
+}
+```
 
 ## Coloring orb effectiveness based on buffs/debuffs
 OrbLib comes with a calculateDamage(int damage) function and calculateBlock(int block) function that are used to take in the amount damage you with to deal or block you wish to gain and calculates it taking buffs and debuffs into account and outputting the correct value.
