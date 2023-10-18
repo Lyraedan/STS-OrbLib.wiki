@@ -243,8 +243,12 @@ Nope, Orbs made by using AbstractOrb or CustomOrb can happily co-exist with Exte
 ## What about Defects old orbs?
 His old orbs themselves remain intact untouched by OrbLib. OrbLib only patches the cards, relics and potions he has that channels them to channel the new versions instead.
 
-## What if I channel an old Defect orb with the new framework.
-There's no guarentee things will work as expect. If you need to use a defect orb use the version provided by OrbLib.
+## What if I channel an old Defect orb with the new framework?
+Channeling a raw AbstractOrb or CustomOrb with ExtendedChannelAction will not work as it expects a ExtendedChannelOrb.
+However channeling with ChannelAction will work just fine.
+
+## Can we channel ExtendedOrbs with ChannelAction?
+Of course, the ExtendedOrbs are a child of CustomOrb and will function just fine with the regular ChannelAction.
 
 ## I don't want to evoke all my orbs when I reach orb full capacity.
 That's ok ExtendedChannelOrb has an additional constructor that takes in an ExtendedOrb and a boolean. The boolean determines if it should evoke all your orbs or not at full capacity.
