@@ -53,6 +53,7 @@ If you already have a character with Orbs changing it to ExtendedOrb will not br
 > OrbLib lets you remove orbs without evoking them. This function is what is called.
 
 ## Utility
+Utility functions are all static functions within OrbLibUtils.
 * Removing Orbs at specific orb indexes
 * Evoking Orbs at specific orb indexes
 * Calculate Orb damage based on Strength, Weakened, Flight
