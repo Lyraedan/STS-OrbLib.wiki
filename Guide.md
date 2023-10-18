@@ -62,7 +62,7 @@ The new versions his cards, potions and relics channel are:
 Having it patched like this allows Defects orb channel cards to be compatible with other characters also using OrbLib
 
 # Code Examples
-Setting up an Orb Listener
+## Setting up an Orb Listener
 ```java
 import orbLib.OrbLib;
 import orbLib.orbs.ExtendedOrb;
@@ -98,4 +98,14 @@ public class StrikeOrb extends ExtendedOrb {
                         System.out.println(evokedOrRemovedOrbName + " was right clicked.");
                 });
         }
-}
+}```
+
+## Removing an Orb Listener
+```java
+... Previous code example
+        @Override
+        public void onEvoked() {
+                // RemoveOrbListener has a check to see if any instance of DefendOrb exists. If none do it removes all the listeners for that orb.
+                RemoveOrbListener(DefendOrb.class);
+        }
+```
