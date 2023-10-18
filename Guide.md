@@ -177,9 +177,10 @@ ExtendedOrb also comes with a renderText(SpriteBatch sb, int passiveAmount, int 
 
 ## Targeting an enemy
 Targeting an enemy has a few steps.
-1. We use the "use" method of our card to pass in the monster we with to attack, if we channel an attack orb in a different way it will target a random enemy
+1. We use the "use" method of our card to pass in the monster we with to attack
 2. Add "AbstractMonster" as a paremeter in your orb constructor
 3. ExtendedOrb contains an orbTarget variable assign it to the one we define in the constructor
+> If the orbTarget is null when the OrbDamageEnemyAction is called it targets a random enemy.
 
 ```java
 // In our card
