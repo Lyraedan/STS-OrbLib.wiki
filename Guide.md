@@ -115,7 +115,7 @@ public class StrikeOrb extends ExtendedOrb {
 ```java
 ... Previous code example
         @Override
-        public void onEvoked() {
+        public void onRightClicked() {
                 // Stop listening to the CHANNELLED event of DefendOrbs
                 OrbLib.orbListener.RemoveListener(DefendOrb.class, OrbListenerType.CHANNELLED);
         }
