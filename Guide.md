@@ -126,3 +126,18 @@ public class StrikeOrb extends ExtendedOrb {
                 OrbLib.orbListener.RemoveListener(DefendOrb.class, OrbListenerType.CHANNELLED);
         }
 ```
+
+## Removing / Evoking your orb
+```java
+... Previous code example
+        @Override
+	public void onStartOfTurn() {
+		boolean shouldEvoke = true;
+                ... Code determining if the orb should be evoked or not at start of turn
+		if(shouldEvoke) {
+	                evoke(); // Evoke this orb
+		} else {
+                        remove(); // Just remove the orb, don't evoke
+                }
+	}
+```
