@@ -218,5 +218,5 @@ public class StrikeOrb extends ExtendedOrb {
                 // Give the player 1 strength and remove the orb.
                 AbstractDungeon.actionManager.addToBottom(new VFXAction(new OrbFlareEffect(this, OrbFlareEffect.OrbFlareColor.FROST), 0.1f));
             	AbstractDungeon.actionManager.addToBottom(new ApplyPowerAction(AbstractDungeon.player, AbstractDungeon.player, new StrengthPower(AbstractDungeon.player, 1), 1));
-remove();
+                remove();
         }
