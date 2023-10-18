@@ -62,4 +62,40 @@ The new versions his cards, potions and relics channel are:
 Having it patched like this allows Defects orb channel cards to be compatible with other characters also using OrbLib
 
 # Code Examples
-hello world
+Setting up an Orb Listener
+```java
+import orbLib.OrbLib;
+import orbLib.orbs.ExtendedOrb;
+import orbLib.util.OrbListenerAction.OrbListenerType;
+
+public class StrikeOrb extends ExtendedOrb {
+        
+        public StrikeOrb() {
+                // Orb constructor stuff here
+
+                // What does the Strike Orb do when a DefendOrb is channelled?
+                OrbLib.orbListener.AddListener(getClass(), DefendOrb.class, OrbListenerType.CHANNELLED, (channelledOrbName) -> {
+                        System.out.println(channelledOrbName + " was channelled.");
+                });
+
+                // What does the Strike Orb do when a DefendOrb is Evoked
+                OrbLib.orbListener.AddListener(getClass(), DefendOrb.class, OrbListenerType.EVOKED, (evokedOrbName) -> {
+                        System.out.println(evokedOrbName + " was evoked.");
+                });
+        
+                // What does the Strike Orb do when a DefendOrb is Removed (Not evoked)
+                OrbLib.orbListener.AddListener(getClass(), DefendOrb.class, OrbListenerType.REMOVED, (removedOrbName) -> {
+                        System.out.println(removedOrbName + " was removed.");
+                });
+        
+                // What does the Strike Orb do when a DefendOrb is either Removed or Evoked
+                OrbLib.orbListener.AddListener(getClass(), DefendOrb.class, OrbListenerType.EVOKED_OR_REMOVED, (evokedOrRemovedOrbName) -> {
+                        System.out.println(evokedOrRemovedOrbName + " was evoked or removed.");
+                });
+
+                // What does the Strike Orb do when a DefendOrb is Right Clicked
+                OrbLib.orbListener.AddListener(getClass(), DefendOrb.class, OrbListenerType.RIGHT_CLICKED, (evokedOrRemovedOrbName) -> {
+                        System.out.println(evokedOrRemovedOrbName + " was right clicked.");
+                });
+        }
+}
