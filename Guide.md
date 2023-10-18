@@ -6,15 +6,19 @@ This base class contains new helper functions to add more functionality to your 
 
 Before you would define your custom orbs like this.
 
-`public class OurOrb extends CustomOrb {
+```java
+public class OurOrb extends CustomOrb {
 ...
-}`
+}
+```
 
 With this library you would define them like this.
 
-`public class OurOrb extends ExtendedOrb {
+```java
+public class OurOrb extends ExtendedOrb {
 ...
-}`
+}
+```
 
 And that's it really.
 
