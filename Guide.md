@@ -226,8 +226,10 @@ public class StrikeOrb extends ExtendedOrb {
             	AbstractDungeon.actionManager.addToBottom(new ApplyPowerAction(AbstractDungeon.player, AbstractDungeon.player, new StrengthPower(AbstractDungeon.player, 1), 1));
                 remove();
         }
+```
 
 ## Evoking an orb in a specific slot
+
 ```java
 ... Orb code
         // Evoke the orb in our third slot
