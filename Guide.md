@@ -35,6 +35,8 @@ If you already have a character with Orbs changing it to ExtendedOrb will not br
 * Orb Listener
 > The Orb listener lets you make one Orb listen out to the events of another.
 > For example you can make OrbA listen out for when OrbB is channelled.
+* Orb Targeting
+> When channelling an orb you can tell it to target a specific enemy much like you would a regular attack. The orb will attack the target, if the target has died any other orbs targeting that enemy will pick a new enemy at random.
 
 ### Orb Listener event types
 * CHANNELLED
