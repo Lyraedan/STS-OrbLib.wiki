@@ -172,3 +172,4 @@ ExtendedOrb also comes with a renderText(SpriteBatch sb, int passiveAmount, int 
                 renderText(sb, BASE_PASSIVE_AMOUNT, BASE_EVOKE_AMOUNT, (int) calculateDamage(this.showEvokeValue ? evokeAmount : passiveAmount))
         }
 ```
+![An orb with no buff or debuff](https://i.imgur.com/pAiNuUk.png) ![An orb with a debuff from Frail](https://i.imgur.com/srIQB8R.png) ![A orb with a buff from Strength](https://i.imgur.com/BOdDTry.png)
