@@ -174,3 +174,39 @@ ExtendedOrb also comes with a renderText(SpriteBatch sb, int passiveAmount, int 
         }
 ```
 ![An orb with no buff or debuff](https://i.imgur.com/pAiNuUk.png) ![An orb with a debuff from Frail](https://i.imgur.com/srIQB8R.png) ![A orb with a buff from Strength](https://i.imgur.com/BOdDTry.png)
+
+## Targeting an enemy
+Targeting an enemy has a few steps.
+1. We use the "use" method of our card to pass in the monster we with to attack, if we channel an attack orb in a different way it will target a random enemy
+2. Add "AbstractMonster" as a paremeter in your orb constructor
+3. Create a private AbstractMonster variable in your Orb and assign it in the constructor
+4. Pass the monster variable to "new OrbDamageEnemyAction(extendedOrb, target, damageInfo, attackEffect)
+
+```java
+// In our card
+        @Override
+        public void use(AbstractPlayer player, AbstractMonster monster) {
+                AbstractDungeon.actionManager.addToBottom(new ExtendedChannelAction(new StrikeOrb(monster)));
+        }
+
+// In our orb
+public class StrikeOrb extends ExtendedOrb {
+        
+        private AbstractMonster target;
+
+        public StrikeOrb(AbstractMonster target) {
+                ... Other constructor code
+                this.target = target;
+        }
+
+        @Override
+        public void onEndOfTurn() {
+                AbstractDungeon.actionManager.addToBottom(
+                        new VFXAction(new OrbFlareEffect(this, OrbFlareEffect.OrbFlareColor.FROST), 0.1f));
+
+    	        int dmg = (int) calculateDamage(passiveAmount);
+    	        AbstractDungeon.actionManager.addToBottom(
+                        new OrbDamageEnemyAction(this, this.orbTarget, new DamageInfo(AbstractDungeon.player, dmg, DamageInfo.DamageType.NORMAL),      AbstractGameAction.AttackEffect.SLASH_DIAGONAL));        
+    }
+        ... Other code
+}
