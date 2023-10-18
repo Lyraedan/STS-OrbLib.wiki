@@ -43,6 +43,12 @@ If you already have a character with Orbs changing it to ExtendedOrb will not br
 * RIGHT_CLICKED
 > Removed orbs are removed without being evoked. For example, an Orb that has effectiveness that hits its turn limit before being evoked.
 
+### New Overridable functions
+* onRightClick
+> OrbLib lets you right click your orb slots to trigger effects. This function is what is called.
+* onRemoved
+> OrbLib has functionality to remove orbs without evoking them. This function is what is called.
+
 ## Utility
 * Removing Orbs at specific orb indexes
 * Evoking Orbs at specific orb indexes
