@@ -37,6 +37,8 @@ If you already have a character with Orbs changing it to ExtendedOrb will not br
 > For example you can make OrbA listen out for when OrbB is channelled.
 * Orb Targeting
 > When channelling an orb you can tell it to target a specific enemy much like you would a regular attack. The orb will attack the target, if the target has died any other orbs targeting that enemy will pick a new enemy at random.
+* Calculate Orb damage based on Strength, Weakened, Flight
+* Calculate Orb block based on Dexterity, Frail
 
 ### Orb Listener event types
 * CHANNELLED
@@ -56,9 +58,7 @@ If you already have a character with Orbs changing it to ExtendedOrb will not br
 Utility functions are all static functions within OrbLibUtils.
 * Removing Orbs at specific orb indexes
 * Evoking Orbs at specific orb indexes
-* Calculate Orb damage based on Strength, Weakened, Flight
-* Calculate Orb block based on Dexterity, Frail
-* Get all new defect orbs
+* Get random new defect orbs
 * Get specific orb index
 * Check if any orb exists
 * Get a list of AbstractOrb of any orb you have that isn't empty.
