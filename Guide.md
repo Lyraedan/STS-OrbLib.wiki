@@ -142,3 +142,16 @@ public class StrikeOrb extends ExtendedOrb {
                 }
 	}
 ```
+
+## Adding Effectiveness to Orbs
+Effectiveness is essentially a turn counter for orbs. When their effectiveness reaches 0 they are removed and not evoked. Ingame their effectiveness counter is displayed below their Magic Number
+```java
+public class StrikeOrb extends ExtendedOrb {
+        ... Variables
+        public StrikeOrb() {
+                // Orb constructor stuff here
+                loseEffectOverTime = true; // This orb is removed after x turns
+                effectAmount = 1; // After 1 turn remove the orb
+        }
+        ... Other code
+}
