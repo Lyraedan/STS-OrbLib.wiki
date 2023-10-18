@@ -235,3 +235,13 @@ public class StrikeOrb extends ExtendedOrb {
         // Evoke the orb in our third slot
         OrbLibUtils.evokeOrbAt(2);
 ```
+
+# Q&A
+## My character already has Orbs does this break them?
+Nope, Orbs made by using AbstractOrb or CustomOrb can happily co-exist with ExtendedOrbs, do note though that those orbs may not be affected by stuff provided by the framework such as the Orb Listener.
+
+## What about Defects old orbs?
+His old orbs themselves remain intact untouched by OrbLib. OrbLib only patches the cards, relics and potions he has that channels them to channel the new versions instead.
+
+## What if I channel an old Defect orb with the new framework.
+There's no guarentee things will work as expect. If you need to use a defect orb use the version provided by OrbLib.
