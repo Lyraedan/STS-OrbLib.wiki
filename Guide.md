@@ -56,3 +56,6 @@ The new versions his cards, potions and relics channel are:
 * DefectPlasmaOrb
 
 Having it patched like this allows Defects orbs to be compatible with other characters also using OrbLib
+
+# Code Examples
+hello world
