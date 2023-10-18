@@ -30,7 +30,7 @@ If you already have a character with Orbs changing it to ExtendedOrb will not br
 ## Functionality
 * Removing Orbs after x amount of turns (Effectiveness)
 * Functionality to evoke all orbs when every orb slot is filled
-> This functionality is triggered when orbs are channelled with "new ExtendedChannelOrb(new OurOrb())"
+> This functionality is triggered when orbs are channelled with "new ExtendedChannelOrb(new OurOrb())", orbs channelled this way MUST extend ExtendedOrb
 * Rightclickable Orbs - Can be used for specific toggle effects
 * Orb Listener
 > The Orb listener lets you make one Orb listen out to the events of another.
