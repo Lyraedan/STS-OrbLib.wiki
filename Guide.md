@@ -2,7 +2,7 @@ Welcome to the STS-OrbLib wiki!
 
 # Using the new framework
 To first get started with the framework you need to add it to your mods Maven dependencies
-Add this to your pom file
+Add this to your pom file and have Maven install it.
 ```xml
 <dependency>
         <groupId>ItsLuke.OrbLib</groupId>
