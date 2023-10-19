@@ -267,3 +267,6 @@ That's ok ExtendedChannelOrb has an additional constructor that takes in an Exte
 
 ## Do you have an Example Character using the framework?
 I do, however he is not ready just yet.
+
+## Can I fully disable evoking all the orbs when you have reached full orb capacity?
+Yes, inside the OrbLib config found in the mod menu you can find a small toggle for enabling and disabling it by default.
