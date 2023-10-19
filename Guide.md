@@ -291,5 +291,5 @@ I do, however he is not ready just yet.
 Yes, inside the OrbLib config found in the mod menu you can find a small toggle for enabling and disabling it by default.
 Alternatively, you can choose to use ChannelAction instead of ExtendedChannelAction and that will work just fine.
 
-### Does Your OrbListener work for Orbs that don't extend ExtendedOrbs
+### Does Your OrbListener work for Orbs that don't extend ExtendedOrbs?
 Currently they do not, the system is designed to work with orbs from this framework. However if there is enough demand for it I try and find a way to make the work with CustomOrb and AbstractOrbs
