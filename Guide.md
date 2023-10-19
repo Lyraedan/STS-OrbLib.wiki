@@ -51,6 +51,8 @@ If you already have a character with Orbs changing it to ExtendedOrb will not br
 > When channelling an orb you can tell it to target a specific enemy much like you would a regular attack. The orb will attack the target, if the target has died any other orbs targeting that enemy will pick a new enemy at random.
 * Calculate Orb damage based on Strength, Weakened, Flight
 * Calculate Orb block based on Dexterity, Frail
+* Evoking all orbs of a specific type
+* Removing all orbs of a specific type
 
 ### Orb Listener event types
 * CHANNELLED
