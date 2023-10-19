@@ -9,7 +9,7 @@ Add this to your pom file
         <artifactId>OrbLib</artifactId>
         <version>1.0.0</version>
         <scope>system</scope>
-        <systemPath>${Steam.path}/workshop/content/646570/3053128606/OrbLib.jar</systemPath>
+        <systemPath>${Steam.path}/workshop/content/646570/3054196384/OrbLib.jar</systemPath>
 </dependency>
 ```
 
