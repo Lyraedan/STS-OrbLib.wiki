@@ -256,7 +256,7 @@ public class StrikeOrb extends ExtendedOrb {
 Nope, Orbs made by using AbstractOrb or CustomOrb can happily co-exist with ExtendedOrbs, do note though that those orbs may not be affected by stuff provided by the framework such as the Orb Listener.
 
 ### What about Defects old orbs?
-His old orbs themselves remain intact untouched by OrbLib. OrbLib only patches the cards, relics and potions he has that channels them to channel the new versions instead.
+His old orbs themselves remain intact untouched by OrbLib. OrbLib only patches the cards, relics and potions he has that channels them to channel the new versions instead. If the patch is disabled he uses his regular orbs.
 
 ### What if I channel an old Defect orb with the new framework?
 Channeling a raw AbstractOrb or CustomOrb with ExtendedChannelAction will not work as it expects an ExtendedOrb.
