@@ -249,24 +249,24 @@ public class StrikeOrb extends ExtendedOrb {
 ```
 
 # Q&A
-## My character already has Orbs does this break them?
+### My character already has Orbs does this break them?
 Nope, Orbs made by using AbstractOrb or CustomOrb can happily co-exist with ExtendedOrbs, do note though that those orbs may not be affected by stuff provided by the framework such as the Orb Listener.
 
-## What about Defects old orbs?
+### What about Defects old orbs?
 His old orbs themselves remain intact untouched by OrbLib. OrbLib only patches the cards, relics and potions he has that channels them to channel the new versions instead.
 
-## What if I channel an old Defect orb with the new framework?
+### What if I channel an old Defect orb with the new framework?
 Channeling a raw AbstractOrb or CustomOrb with ExtendedChannelAction will not work as it expects a ExtendedChannelOrb.
 However channeling with ChannelAction will work just fine.
 
-## Can we channel ExtendedOrbs with ChannelAction?
+### Can we channel ExtendedOrbs with ChannelAction?
 Of course, the ExtendedOrbs are a child of CustomOrb and will function just fine with the regular ChannelAction.
 
-## I don't want to evoke all my orbs when I reach orb full capacity.
+### I don't want to evoke all my orbs when I reach orb full capacity.
 That's ok ExtendedChannelOrb has an additional constructor that takes in an ExtendedOrb and a boolean. The boolean determines if it should evoke all your orbs or not at full capacity.
 
-## Do you have an Example Character using the framework?
+### Do you have an Example Character using the framework?
 I do, however he is not ready just yet.
 
-## Can I fully disable evoking all the orbs when you have reached full orb capacity?
+### Can I fully disable evoking all the orbs when you have reached full orb capacity?
 Yes, inside the OrbLib config found in the mod menu you can find a small toggle for enabling and disabling it by default.
