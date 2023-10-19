@@ -266,7 +266,8 @@ However channeling with ChannelAction will work just fine.
 Of course, the ExtendedOrbs are a child of CustomOrb and will function just fine with the regular ChannelAction.
 
 ### I don't want to evoke all my orbs when I reach orb full capacity.
-That's ok ExtendedChannelOrb has an additional constructor that takes in an ExtendedOrb and a boolean. The boolean determines if it should evoke all your orbs or not at full capacity.
+That's ok ExtendedChannelAction has an additional constructor that takes in an ExtendedOrb and a boolean. The boolean determines if it should evoke all your orbs or not at full capacity.
+This way you can control whether or not you want this feature to trigger.
 
 ### Do you have an Example Character using the framework?
 I do, however he is not ready just yet.
