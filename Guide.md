@@ -77,6 +77,7 @@ Utility functions are all static functions within OrbLibUtils.
 * Check if any orb exists
 * Get a list of AbstractOrb of any orb you have that isn't empty.
 * Increasing your max orb count without the 10 orb limit.
+* Get Orbs of specific type
 
 # Base Game Patches
 While OrbLib aims to keep base game patches to a minimum The Defect has been patched so that he uses orbs that use the framework rather then his usual orbs.
