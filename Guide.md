@@ -7,7 +7,7 @@ Add this to your pom file and have Maven install it.
 <dependency>
         <groupId>ItsLuke.OrbLib</groupId>
         <artifactId>OrbLib</artifactId>
-        <version>1.0.0</version>
+        <version>1.1.0</version>
         <scope>system</scope>
         <systemPath>${Steam.path}/workshop/content/646570/3054196384/OrbLib.jar</systemPath>
 </dependency>
@@ -53,6 +53,7 @@ If you already have a character with Orbs changing it to ExtendedOrb will not br
 * Calculate Orb block based on Dexterity, Frail
 * Evoking all orbs of a specific type
 * Removing all orbs of a specific type
+* Trigger channelled orb effect on victory
 
 ### Orb Listener event types
 * CHANNELLED
@@ -67,6 +68,8 @@ If you already have a character with Orbs changing it to ExtendedOrb will not br
 > OrbLib lets you right click your orb slots to trigger effects. This function is what is called.
 * onRemoved
 > OrbLib lets you remove orbs without evoking them. This function is what is called.
+* onVictory(isPlayerDying)
+> OrbLib lets channelled orbs trigger an effect on victory. This function is what is called.
 
 ## Utility
 Utility functions are all static functions within OrbLibUtils.
