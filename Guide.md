@@ -270,6 +270,17 @@ public class StrikeOrb extends ExtendedOrb {
         }
 ```
 
+## Triggering channelled orb on victory
+```java
+...Orb code
+        @Override
+        public void onVictory(boolean playerIsDying) {
+    	        if(!playerIsDying) {
+    		        System.out.println("Channelled orb effect. Victory.");
+    	        }
+        }
+```
+
 # Q&A
 ### My character already has Orbs does this break them?
 Nope, Orbs made by using AbstractOrb or CustomOrb can happily co-exist with ExtendedOrbs, do note though that those orbs may not be affected by stuff provided by the framework such as the Orb Listener.
