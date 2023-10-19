@@ -80,9 +80,6 @@ Utility functions are all static functions within OrbLibUtils.
 While OrbLib aims to keep base game patches to a minimum The Defect has been patched so that he uses orbs that use the framework rather then his usual orbs.
 Don't worry if your mod uses his base game orbs they still happily exist and function like usual.
 
-I've heard your feedback. I have made the Defect base game patches an optional toggle in the OrbLib mod config.
-This patch is DISABLED by default.
-
 The new versions his cards, potions and relics channel are:
 * DefectLightningOrb
 * DefectFrostOrb
@@ -90,6 +87,9 @@ The new versions his cards, potions and relics channel are:
 * DefectPlasmaOrb
 
 Having it patched like this allows Defects orb channel cards to be compatible with other characters also using OrbLib
+
+**I've heard your feedback. I have made the Defect base game patches an optional toggle in the OrbLib mod config.
+This patch is DISABLED by default.**
 
 # Code Examples
 ## Setting up an Orb Listener
