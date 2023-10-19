@@ -251,6 +251,19 @@ public class StrikeOrb extends ExtendedOrb {
         OrbLibUtils.evokeOrbAt(2);
 ```
 
+## Removing / Evoking orbs of a specific type
+```java
+...Orb code
+        // Evoke all DefendOrbs
+        int evokedCount = OrbLibUtils.evokeOrbsOfType(DefendOrb.class); // returns the number of orbs that were evoked
+        int removedCount = OrbLibUtils.removeOrbsOfType(DefendOrb.class); // returns the number of orbs that were removed
+        for(int i = 0; i < evokedCount; i++) {
+                // Add one strength for every orb that was evoked
+                AbstractDungeon.actionManager.addToBottom(new VFXAction(new OrbFlareEffect(this, OrbFlareEffect.OrbFlareColor.FROST), 0.1f));
+            	AbstractDungeon.actionManager.addToBottom(new ApplyPowerAction(AbstractDungeon.player, AbstractDungeon.player, new StrengthPower(AbstractDungeon.player, 1), 1));
+        }
+```
+
 # Q&A
 ### My character already has Orbs does this break them?
 Nope, Orbs made by using AbstractOrb or CustomOrb can happily co-exist with ExtendedOrbs, do note though that those orbs may not be affected by stuff provided by the framework such as the Orb Listener.
