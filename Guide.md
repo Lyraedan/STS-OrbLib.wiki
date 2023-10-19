@@ -179,7 +179,7 @@ public class StrikeOrb extends ExtendedOrb {
 ![An orb with effectiveness](https://i.imgur.com/pAiNuUk.png)
 
 ## Coloring orb value based on buffs/debuffs
-OrbLib comes with a calculateDamage(int damage) function and calculateBlock(int block) function that are used to take in the amount damage you with to deal or block you wish to gain and calculates it taking buffs and debuffs into account and outputting the correct value.
+OrbLib comes with a calculateDamage(int damage) function and calculateBlock(int block) function that are used to take in the amount damage you wish to deal or block you wish to gain and calculates it taking buffs and debuffs into account and outputting the correct value.
 
 ExtendedOrb also comes with a renderText(SpriteBatch sb, int passiveAmount, int evokeAmount, int calculated) function that will render text based on where it lies in the calculate. If the calculated value is less then the passive or evoke amounts it will be red, if its more it'll be green and if its equal it'll be white.
 ```java
