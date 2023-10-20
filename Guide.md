@@ -303,7 +303,8 @@ public class StrikeOrb extends ExtendedOrb {
                 ... Evoke code
                 // Is this the last of our strike orbs if so remove all our evoked listeners.
                 if(isLastOfCurrentType()) {
-    	        	RemoveAllOrbListenersOfType(OrbListenerType.EVOKED); // Remove our 2 EVOKE listeners we setup, the CHANNELLED one remains.
+                        // Remove our 2 EVOKE listeners we setup, the CHANNELLED one remains.
+    	        	RemoveAllOrbListenersOfType(OrbListenerType.EVOKED);
     	        }
         }
 ```
