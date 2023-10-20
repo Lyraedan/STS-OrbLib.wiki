@@ -137,13 +137,14 @@ public class StrikeOrb extends ExtendedOrb {
 }
 ```
 
-## Removing an Orb Listener
+## Removing all your Orb Listeners from your orb
 ```java
 ... Previous code example
         @Override
         public void onEvoked() {
-                // RemoveOrbListener has a check to see if any instance of DefendOrb exists. If none do it removes all the listeners for that orb.
-                RemoveOrbListener(DefendOrb.class);
+                if(isLastOfCurrentType()) {
+                        RemoveAllOrbListeners();
+                }
         }
 ```
 
@@ -153,7 +154,7 @@ public class StrikeOrb extends ExtendedOrb {
         @Override
         public void onRightClicked() {
                 // Stop listening to the CHANNELLED event of DefendOrbs
-                OrbLib.orbListener.RemoveListener(DefendOrb.class, OrbListenerType.CHANNELLED);
+                RemoveOrbListener(DefendOrb.class, OrbListenerType.CHANNELLED);
         }
 ```
 
