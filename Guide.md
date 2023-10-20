@@ -158,6 +158,34 @@ public class StrikeOrb extends ExtendedOrb {
         }
 ```
 
+## Removing specific listeners off your orb
+```java
+...Orb code
+        public StrikeOrb() {
+                OrbLib.orbListener.AddListener(getClass(), DefendOrb.class, OrbListenerType.EVOKED, (evokedOrbName) -> {
+                        System.out.println(evokedOrbName + " was evoked.");
+                });
+
+                OrbLib.orbListener.AddListener(getClass(), PoisonOrb.class, OrbListenerType.EVOKED, (evokedOrbName) -> {
+                        System.out.println(evokedOrbName + " was evoked.");
+                });
+
+                OrbLib.orbListener.AddListener(getClass(), WeakOrb.class, OrbListenerType.CHANNELLED, (evokedOrbName) -> {
+                        System.out.println(evokedOrbName + " was evoked.");
+                });
+        }
+
+        @Override
+        public void onEvoked() {
+                ... Evoke code
+                // Is this the last of our strike orbs if so remove all our evoked listeners.
+                if(isLastOfCurrentType()) {
+                        // Remove our 2 EVOKE listeners we setup, the CHANNELLED one remains.
+    	        	RemoveAllOrbListenersOfType(OrbListenerType.EVOKED);
+    	        }
+        }
+```
+
 ## Removing / Evoking your orb
 ```java
 ... Previous code example
@@ -278,34 +306,6 @@ public class StrikeOrb extends ExtendedOrb {
         public void onVictory(boolean playerIsDying) {
     	        if(!playerIsDying) {
     		        System.out.println("Channelled orb effect. Victory.");
-    	        }
-        }
-```
-
-## Removing specific listeners off your orb
-```java
-...Orb code
-        public StrikeOrb() {
-                OrbLib.orbListener.AddListener(getClass(), DefendOrb.class, OrbListenerType.EVOKED, (evokedOrbName) -> {
-                        System.out.println(evokedOrbName + " was evoked.");
-                });
-
-                OrbLib.orbListener.AddListener(getClass(), PoisonOrb.class, OrbListenerType.EVOKED, (evokedOrbName) -> {
-                        System.out.println(evokedOrbName + " was evoked.");
-                });
-
-                OrbLib.orbListener.AddListener(getClass(), WeakOrb.class, OrbListenerType.CHANNELLED, (evokedOrbName) -> {
-                        System.out.println(evokedOrbName + " was evoked.");
-                });
-        }
-
-        @Override
-        public void onEvoked() {
-                ... Evoke code
-                // Is this the last of our strike orbs if so remove all our evoked listeners.
-                if(isLastOfCurrentType()) {
-                        // Remove our 2 EVOKE listeners we setup, the CHANNELLED one remains.
-    	        	RemoveAllOrbListenersOfType(OrbListenerType.EVOKED);
     	        }
         }
 ```
