@@ -201,6 +201,27 @@ public class StrikeOrb extends ExtendedOrb {
 	}
 ```
 
+## Evoking an orb in a specific slot
+
+```java
+... Orb code
+        // Evoke the orb in our third slot
+        OrbLibUtils.evokeOrbAt(2);
+```
+
+## Removing / Evoking orbs of a specific type
+```java
+...Orb code
+        // Evoke all DefendOrbs
+        int evokedCount = OrbLibUtils.evokeOrbsOfType(DefendOrb.class); // returns the number of orbs that were evoked
+        int removedCount = OrbLibUtils.removeOrbsOfType(DefendOrb.class); // returns the number of orbs that were removed
+        for(int i = 0; i < evokedCount; i++) {
+                // Add one strength for every orb that was evoked
+                AbstractDungeon.actionManager.addToBottom(new VFXAction(new OrbFlareEffect(this, OrbFlareEffect.OrbFlareColor.FROST), 0.1f));
+            	AbstractDungeon.actionManager.addToBottom(new ApplyPowerAction(AbstractDungeon.player, AbstractDungeon.player, new StrengthPower(AbstractDungeon.player, 1), 1));
+        }
+```
+
 ## Adding Effectiveness to Orbs
 Effectiveness is essentially a turn counter for orbs. When their effectiveness reaches 0 they are removed and not evoked. Ingame their effectiveness counter is displayed below their Magic Number
 ```java
@@ -275,27 +296,6 @@ public class StrikeOrb extends ExtendedOrb {
                 AbstractDungeon.actionManager.addToBottom(new VFXAction(new OrbFlareEffect(this, OrbFlareEffect.OrbFlareColor.FROST), 0.1f));
             	AbstractDungeon.actionManager.addToBottom(new ApplyPowerAction(AbstractDungeon.player, AbstractDungeon.player, new StrengthPower(AbstractDungeon.player, 1), 1));
                 remove();
-        }
-```
-
-## Evoking an orb in a specific slot
-
-```java
-... Orb code
-        // Evoke the orb in our third slot
-        OrbLibUtils.evokeOrbAt(2);
-```
-
-## Removing / Evoking orbs of a specific type
-```java
-...Orb code
-        // Evoke all DefendOrbs
-        int evokedCount = OrbLibUtils.evokeOrbsOfType(DefendOrb.class); // returns the number of orbs that were evoked
-        int removedCount = OrbLibUtils.removeOrbsOfType(DefendOrb.class); // returns the number of orbs that were removed
-        for(int i = 0; i < evokedCount; i++) {
-                // Add one strength for every orb that was evoked
-                AbstractDungeon.actionManager.addToBottom(new VFXAction(new OrbFlareEffect(this, OrbFlareEffect.OrbFlareColor.FROST), 0.1f));
-            	AbstractDungeon.actionManager.addToBottom(new ApplyPowerAction(AbstractDungeon.player, AbstractDungeon.player, new StrengthPower(AbstractDungeon.player, 1), 1));
         }
 ```
 
