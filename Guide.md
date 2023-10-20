@@ -293,7 +293,7 @@ public class StrikeOrb extends ExtendedOrb {
                         System.out.println(evokedOrbName + " was evoked.");
                 });
 
-                OrbLib.orbListener.AddListener(getClass(), WeakOrb.class, OrbListenerType.EVOKED, (evokedOrbName) -> {
+                OrbLib.orbListener.AddListener(getClass(), WeakOrb.class, OrbListenerType.CHANNELLED, (evokedOrbName) -> {
                         System.out.println(evokedOrbName + " was evoked.");
                 });
         }
@@ -303,7 +303,7 @@ public class StrikeOrb extends ExtendedOrb {
                 ... Evoke code
                 // Is this the last of our strike orbs if so remove all our evoked listeners.
                 if(isLastOfCurrentType()) {
-    	        	RemoveAllOrbListenersOfType(OrbListenerType.EVOKED);
+    	        	RemoveAllOrbListenersOfType(OrbListenerType.EVOKED); // Remove our 2 EVOKE listeners we setup, the CHANNELLED one remains.
     	        }
         }
 ```
