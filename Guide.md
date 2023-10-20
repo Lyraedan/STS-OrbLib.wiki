@@ -301,7 +301,7 @@ public class StrikeOrb extends ExtendedOrb {
         @Override
         public void onEvoked() {
                 ... Evoke code
-                // IS this the last of our strike orbs if so remove all our evoked listeners.
+                // Is this the last of our strike orbs if so remove all our evoked listeners.
                 if(isLastOfCurrentType()) {
     	        	RemoveAllOrbListenersOfType(OrbListenerType.EVOKED);
     	        }
