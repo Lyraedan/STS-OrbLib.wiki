@@ -133,6 +133,15 @@ public class StrikeOrb extends ExtendedOrb {
                 OrbLib.orbListener.AddListener(getClass(), DefendOrb.class, OrbListenerType.RIGHT_CLICKED, (evokedOrRemovedOrbName) -> {
                         System.out.println(evokedOrRemovedOrbName + " was right clicked.");
                 });
+
+                // Apply a listener to multiple orbs at once
+                ArrayList<Class<?>> listOfOrbs = new ArrayList<Class<?>>();
+                listOfOrbs.add(DefendOrb.class);
+                listOfOrbs.add(PoisonOrb.class);
+                listOfOrbs.add(WeakenOrb.class);
+                OrbLib.orbListener.AddListenerMultiple(getClass(), orbsList, OrbListenerType.EVOKED, (className) -> {
+        	        System.out.println("One of the listed orbs was invoke. It was " + className);          
+                });
         }
 }
 ```
