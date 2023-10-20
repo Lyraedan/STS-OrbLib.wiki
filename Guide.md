@@ -140,7 +140,7 @@ public class StrikeOrb extends ExtendedOrb {
                 listOfOrbs.add(PoisonOrb.class);
                 listOfOrbs.add(WeakenOrb.class);
                 OrbLib.orbListener.AddListenerMultiple(getClass(), orbsList, OrbListenerType.EVOKED, (className) -> {
-        	        System.out.println("One of the listed orbs was invoke. It was " + className);          
+        	        System.out.println("One of the listed orbs was evoked. It was " + className);          
                 });
         }
 }
