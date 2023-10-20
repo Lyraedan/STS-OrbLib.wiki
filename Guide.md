@@ -281,6 +281,33 @@ public class StrikeOrb extends ExtendedOrb {
         }
 ```
 
+## Removing specific listeners off your orb
+```java
+...Orb code
+        public StrikeOrb() {
+                OrbLib.orbListener.AddListener(getClass(), DefendOrb.class, OrbListenerType.EVOKED, (evokedOrbName) -> {
+                        System.out.println(evokedOrbName + " was evoked.");
+                });
+
+                OrbLib.orbListener.AddListener(getClass(), PoisonOrb.class, OrbListenerType.EVOKED, (evokedOrbName) -> {
+                        System.out.println(evokedOrbName + " was evoked.");
+                });
+
+                OrbLib.orbListener.AddListener(getClass(), WeakOrb.class, OrbListenerType.EVOKED, (evokedOrbName) -> {
+                        System.out.println(evokedOrbName + " was evoked.");
+                });
+        }
+
+        @Override
+        public void onEvoked() {
+                ... Evoke code
+                // IS this the last of our strike orbs if so remove all our evoked listeners.
+                if(isLastOfCurrentType()) {
+    	        	RemoveAllOrbListenersOfType(OrbListenerType.EVOKED);
+    	        }
+        }
+```
+
 # Q&A
 ### My character already has Orbs does this break them?
 Nope, Orbs made by using AbstractOrb or CustomOrb can happily co-exist with ExtendedOrbs, do note though that those orbs may not be affected by stuff provided by the framework such as the Orb Listener.
