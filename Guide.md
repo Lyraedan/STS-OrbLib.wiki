@@ -54,7 +54,7 @@ If you already have a character with Orbs changing it to ExtendedOrb will not br
 * Evoking all orbs of a specific type
 * Removing all orbs of a specific type
 * Trigger channelled orb effect on victory
-* Orb Intents
+* Orb Intents, [see intents here](https://github.com/Lyraedan/STS-OrbLib/wiki/Guide#orb-intents)
 
 ### Orb Listener event types
 * CHANNELLED
