@@ -429,8 +429,8 @@ public class DefendOrb extends ExtendedOrb {
 ```
 
 ### How orb intents look ingame
-Applying a defense and a buff to the player and dealing damage and applying a debuff to enemies
-![](https://i.imgur.com/6yt1qwi.png)
+Applying a defense to the player and applying a debuff and aggression to the enemy
+![](https://i.imgur.com/OGUOeQO.png)
 
 # Q&A
 ### My character already has Orbs does this break them?
