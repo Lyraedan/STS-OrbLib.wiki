@@ -54,6 +54,7 @@ If you already have a character with Orbs changing it to ExtendedOrb will not br
 * Evoking all orbs of a specific type
 * Removing all orbs of a specific type
 * Trigger channelled orb effect on victory
+* Orb Intents
 
 ### Orb Listener event types
 * CHANNELLED
@@ -318,6 +319,87 @@ public class StrikeOrb extends ExtendedOrb {
     	        }
         }
 ```
+
+# Orb Intents
+## What are orb intents?
+Orb intents are something you can apply when you channel an orb, these can either target an enemy or the player.
+They are a small indicator to help you keep track of what your orbs are doing.
+However you will have to tell the orbs when to add or remove the intents.
+
+There are currently 7 orb intents.
+* new OrbIntentAggressive(target, amount)
+* new OrbIntentDefensive(target, amount)
+* new OrbIntentBuff(target, amount)
+* new OrbIntentDebuff(target, amount)
+* new OrbIntentSleep(target, amount)
+* new OrbIntentStun(target, amount)
+* new OrbIntentUnknown(target, amount)
+
+There are 4 functions to control adding and removing intent, these are accessible to any orbs extending ExtendedOrb
+* addIntent(target, orbIntent)
+* addIntentAllEnemies(orbIntent)
+* removeIntent(target, orbIntent)
+* removeIntentAllEnemies(orbIntent)
+
+## Orb intent code examples
+### Adding and removing an orb intent to and from a single enemy
+```java
+public class StrikeOrb extends ExtendedOrb {
+
+        public StrikeOrb(AbstractMonster target) {
+                ... Other constructor code
+                this.orbTarget = target;
+
+		int passive = (int) calculateDamage(passiveAmount);
+		addIntent(target, new OrbIntentAggressive(target, passive));
+        }
+
+        @Overrride
+        public void onEvoked() {
+                .. Evoke code
+                int dmg = (int) calculateDamage(passiveAmount);
+    	        removeIntent(this.orbTarget, new OrbIntentAggressive(null, dmg));
+        }
+
+        @Override
+        public void onEndOfTurn() {
+                ... Code to damage the enemy target
+    	        int dmg = (int) calculateDamage(passiveAmount);
+    	        removeIntent(this.orbTarget, new OrbIntentAggressive(null, dmg));     
+    }
+        ... Other code
+}
+```
+
+### Adding and removing and orb intent to and from all enemies
+```java
+public class PoisonOrb extends ExtendedOrb {
+
+        public PoisonOrb () {
+                ... Other constructor code
+
+        	// Since we are applying to all enemies the orb intent target can be null
+        	addIntentAllEnemies(new OrbIntentDebuff(null, passiveAmount));
+        }
+
+        @Overrride
+        public void onEvoked() {
+                .. Evoke code
+                removeIntentAllEnemies(new OrbIntentDebuff(null, passiveAmount));
+        }
+
+        @Override
+        public void onEndOfTurn() {
+                .. Code to apply effects
+                removeIntentAllEnemies(new OrbIntentDebuff(null, passiveAmount));
+    }
+        ... Other code
+}
+```
+
+### How orb intents look ingame
+Applying a defense and a buff to the player and dealing damage and applying a debuff to enemies
+![](https://i.imgur.com/6yt1qwi.png)
 
 # Q&A
 ### My character already has Orbs does this break them?
