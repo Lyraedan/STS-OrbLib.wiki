@@ -282,6 +282,10 @@ public class StrikeOrb extends ExtendedOrb {
         public StrikeOrb(AbstractMonster target) {
                 ... Other constructor code
                 this.orbTarget = target;
+
+                if(this.orbTarget == null) {
+                        this.orbTarget = getRandomTarget();
+                }
         }
 
         @Override
@@ -353,8 +357,11 @@ public class StrikeOrb extends ExtendedOrb {
                 ... Other constructor code
                 this.orbTarget = target;
 
+                if(this.orbTarget == null) {
+                        this.orbTarget = getRandomTarget();
+                }
 		int passive = (int) calculateDamage(passiveAmount);
-		addIntent(target, new OrbIntentAggressive(target, passive));
+		addIntent(this.orbTarget, new OrbIntentAggressive(this.orbTarget, passive));
         }
 
         @Overrride
