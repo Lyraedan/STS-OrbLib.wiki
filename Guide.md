@@ -326,6 +326,9 @@ Orb intents are something you can apply when you channel an orb, these can eithe
 They are a small indicator to help you keep track of what your orbs are doing.
 However you will have to tell the orbs when to add or remove the intents.
 
+**NOTE:** Orb intents are purely optional. You don't have to use them if you don't want too.
+If you want to turn off orb intents all together they can be turned off in the OrbLib mod config.
+
 There are currently 7 orb intents.
 * new OrbIntentAggressive(target, amount)
 * new OrbIntentDefensive(target, amount)
