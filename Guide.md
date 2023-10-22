@@ -7,7 +7,7 @@ Add this to your pom file and have Maven install it.
 <dependency>
         <groupId>ItsLuke.OrbLib</groupId>
         <artifactId>OrbLib</artifactId>
-        <version>1.3.0</version>
+        <version>1.3.1</version>
         <scope>system</scope>
         <systemPath>${Steam.path}/workshop/content/646570/3054196384/OrbLib.jar</systemPath>
 </dependency>
