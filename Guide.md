@@ -400,6 +400,34 @@ public class PoisonOrb extends ExtendedOrb {
 }
 ```
 
+### Applying orb intents to the player
+```java
+public class DefendOrb extends ExtendedOrb {
+
+        public DefendOrb () {
+                ... Other constructor code
+
+        	// Apply the defensive orb intent to the player
+        	addIntent(AbstractDungeon.player, new OrbIntentDefensive(AbstractDungeon.player, passiveAmount));
+        }
+
+        @Overrride
+        public void onEvoked() {
+                .. Evoke code
+                int block = (int) calculateBlock(passiveAmount);
+                removeIntent(AbstractDungeon.player, new OrbIntentDefensive(null, block));
+        }
+
+        @Override
+        public void onEndOfTurn() {
+                .. Code to apply effects
+                int block = (int) calculateBlock(passiveAmount);
+                removeIntent(AbstractDungeon.player, new OrbIntentDefensive(null, block));
+    }
+        ... Other code
+}
+```
+
 ### How orb intents look ingame
 Applying a defense and a buff to the player and dealing damage and applying a debuff to enemies
 ![](https://i.imgur.com/6yt1qwi.png)
